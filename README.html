@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot RAG para DSM - Documentação</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+        
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            border-left: 4px solid #764ba2;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            color: #555;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        .intro {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+        
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #c7254e;
+        }
+        
+        pre code {
+            background: transparent;
+            padding: 0;
+            color: #f8f8f2;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .file-structure {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        .tech-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .info {
+            background: #d1ecf1;
+            border-left: 4px solid #0c5460;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .steps {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        .steps ol {
+            margin-left: 20px;
+        }
+        
+        strong {
+            color: #667eea;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #eee;
+            text-align: center;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Chatbot RAG para DSM</h1>
+        
+        <div class="intro">
+            <p><strong>Assistente conversacional</strong> com RAG (Retrieval-Augmented Generation) para responder perguntas sobre o curso de <strong>Desenvolvimento de Software Multiplataforma (DSM)</strong>, usando um LLM local gratuito e busca vetorial com FAISS.</p>
+        </div>
+
+        <h2>📁 Estrutura do Projeto</h2>
+        <div class="file-structure">
+P3/<br>
+├── rag_chatbot.py          # Script principal (CLI)<br>
+├── requirements.txt        # Dependências do projeto<br>
+├── README.md              # Documentação em Markdown<br>
+├── README.html            # Documentação em HTML<br>
+├── COMO_USAR.txt          # Instruções de uso<br>
+├── EXEMPLO_DIALOGO.txt    # Exemplo de 5 interações<br>
+├── data/<br>
+│   └── grade_curricular_dsm.txt  # Base de conhecimento<br>
+├── venv/                  # Ambiente virtual Python<br>
+├── faiss_index.bin        # Índice FAISS (gerado automaticamente)<br>
+├── chunks_meta.csv        # Metadados dos chunks<br>
+└── dialogo.jsonl          # Log das conversas
+        </div>
+
+        <h2>⚙️ Instalação e Configuração</h2>
+        
+        <div class="steps">
+            <h3>Passo 1: Ativar o ambiente virtual</h3>
+            <pre><code>.\venv\Scripts\Activate.ps1</code></pre>
+            
+            <h3>Passo 2: Instalar dependências</h3>
+            <pre><code>pip install -r requirements.txt</code></pre>
+            
+            <p>Ou manualmente:</p>
+            <pre><code>pip install transformers sentence-transformers faiss-cpu torch pandas numpy</code></pre>
+        </div>
+
+        <h2>🚀 Como Usar</h2>
+        
+        <h3>Executar o chatbot</h3>
+        <pre><code>python rag_chatbot.py</code></pre>
+        
+        <div class="info">
+            <strong>O que acontece ao executar:</strong>
+            <ol>
+                <li>Carrega a base de conhecimento do curso DSM</li>
+                <li>Constrói o índice FAISS (apenas na primeira execução)</li>
+                <li>Carrega o modelo de embeddings</li>
+                <li>Inicia um loop interativo</li>
+            </ol>
+            <p>Digite suas perguntas e pressione <strong>Enter</strong>. Digite <code>sair</code> para encerrar.</p>
+        </div>
+
+        <h2>💬 Tipos de Perguntas Suportadas</h2>
+        
+        <h3>✅ Listar disciplinas por semestre</h3>
+        <ul>
+            <li>"quais materias vou ter no primeiro semestre?"</li>
+            <li>"liste as disciplinas do terceiro semestre"</li>
+            <li>"materias do quinto semestre"</li>
+        </ul>
+        
+        <h3>✅ Detalhes de uma disciplina específica</h3>
+        <ul>
+            <li>"o que vou aprender em Design Digital?"</li>
+            <li>"sobre Banco de Dados Relacional"</li>
+            <li>"o que é ensinado em Engenharia de Software I?"</li>
+        </ul>
+        
+        <h3>✅ Conteúdo de um semestre</h3>
+        <ul>
+            <li>"o que vou aprender no segundo semestre?"</li>
+            <li>"conteúdo do quarto semestre"</li>
+        </ul>
+        
+        <h3>✅ Identificar semestre de uma disciplina</h3>
+        <ul>
+            <li>"em qual semestre vou aprender Computação em Nuvem?"</li>
+            <li>"quando vou ter Machine Learning?"</li>
+            <li>"que semestre tem Estrutura de Dados?"</li>
+        </ul>
+        
+        <h3>✅ Informações gerais do curso</h3>
+        <ul>
+            <li>"quais são as áreas do curso?"</li>
+            <li>"quais competências o curso desenvolve?"</li>
+            <li>"qual a duração do curso?"</li>
+        </ul>
+
+        <h2>📸 Exemplos de Diálogos (Screenshots)</h2>
+        
+        <div class="info">
+            <p><strong>Veja exemplos reais de interações com o chatbot:</strong></p>
+        </div>
+        
+        <h3>Perguntas 1 - 4</h3>
+        <img src="data/print 1.PNG" alt="Exemplo de diálogo 1" style="width: 100%; border: 2px solid #ddd; border-radius: 8px; margin: 15px 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h3>Pergunta 5</h3>
+        <img src="data/print 2.PNG" alt="Exemplo de diálogo 2" style="width: 100%; border: 2px solid #ddd; border-radius: 8px; margin: 15px 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <div class="info">
+            <p>💡 <strong>Dica:</strong> Para mais exemplos detalhados, consulte o arquivo <code>EXEMPLO_DIALOGO.txt</code>.</p>
+        </div>
+
+        <h2>📦 Arquivos Gerados Automaticamente</h2>
+        <ul>
+            <li><strong>faiss_index.bin</strong>: Índice vetorial para busca rápida (reutilizado entre execuções)</li>
+            <li><strong>chunks_meta.csv</strong>: Metadados dos chunks de texto indexados</li>
+            <li><strong>dialogo.jsonl</strong>: Log de todas as interações (1 linha JSON por turno)</li>
+        </ul>
+        
+        <div class="info">
+            <p>💡 <strong>Dica:</strong> Para reconstruir o índice com novos dados, delete <code>faiss_index.bin</code> e <code>chunks_meta.csv</code>, depois execute o script novamente.</p>
+        </div>
+
+        <h2>🛠️ Tecnologias Utilizadas</h2>
+        <div style="margin: 20px 0;">
+            <span class="tech-badge">Python 3.10+</span>
+            <span class="tech-badge">Transformers (Hugging Face)</span>
+            <span class="tech-badge">Sentence Transformers</span>
+            <span class="tech-badge">FAISS</span>
+            <span class="tech-badge">PyTorch</span>
+            <span class="tech-badge">Pandas</span>
+            <span class="tech-badge">NumPy</span>
+        </div>
+        
+        <h3>Detalhes Técnicos</h3>
+        <ul>
+            <li><strong>Modelo de Embeddings:</strong> <code>sentence-transformers/all-MiniLM-L6-v2</code></li>
+            <li><strong>Índice Vetorial:</strong> FAISS IndexFlatIP (cosine similarity)</li>
+            <li><strong>Chunking:</strong> Janela deslizante (800 caracteres, 200 overlap)</li>
+            <li><strong>Estratégia:</strong> Busca direta no arquivo + formatação baseada em regras</li>
+        </ul>
+
+        <h2>🎯 Funcionalidades Principais</h2>
+        <ol>
+            <li><strong>Busca Semântica:</strong> Usa embeddings para encontrar conteúdo relevante</li>
+            <li><strong>Formatação Inteligente:</strong> 5 regras de formatação para respostas organizadas</li>
+            <li><strong>Busca Direta:</strong> Lê arquivo original para listas de disciplinas (evita problemas de chunking)</li>
+            <li><strong>Cache de Índice:</strong> Reutiliza índice FAISS entre execuções</li>
+            <li><strong>Log de Conversas:</strong> Salva todas as interações em formato JSONL</li>
+        </ol>
+
+        <h2>⚠️ Limitações</h2>
+        <ul>
+            <li>Sem memória de contexto entre perguntas diferentes</li>
+            <li>Qualidade das respostas depende da base de conhecimento fornecida</li>
+            <li>Respostas limitadas ao conteúdo do arquivo <code>grade_curricular_dsm.txt</code></li>
+        </ul>
+        
+        <div class="info">
+            <p>✅ Para recriar o ambiente use:</p>
+            <pre><code>python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python rag_chatbot.py</code></pre>
+        </div>
+
+        <h2>🔧 Solução de Problemas</h2>
+        
+        <h3>❌ Erro "No module named 'pandas'"</h3>
+        <p><strong>Solução:</strong> Ative o ambiente virtual e instale as dependências:</p>
+        <pre><code>.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt</code></pre>
+        
+        <h3>❌ Respostas incoerentes ou incorretas</h3>
+        <p><strong>Solução:</strong> Reconstrua o índice FAISS:</p>
+        <pre><code>Remove-Item faiss_index.bin, chunks_meta.csv
+python rag_chatbot.py</code></pre>
+        
+        <h3>❌ Erro ao carregar modelo</h3>
+        <p><strong>Solução:</strong> Aguarde o download automático dos modelos na primeira execução (pode demorar alguns minutos).</p>
+
+        <div class="footer">
+            <p>Desenvolvido para a disciplina de Processamento de Linguagem Natural</p>
+            <p>Curso: Desenvolvimento de Software Multiplataforma (DSM)</p>
+            <p>Aluno: Aliceu Donizete Fontana Junior</p>
+            <p>Data: Dezembro de 2025</p>
+        </div>
+    </div>
+</body>
+</html>

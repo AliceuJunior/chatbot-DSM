@@ -1,0 +1,165 @@
+GRADE CURRICULAR - CURSO SUPERIOR DE TECNOLOGIA EM DESENVOLVIMENTO DE SOFTWARE MULTIPLATAFORMA (DSM)
+
+O curso de DSM forma profissionais capacitados para desenvolver aplicações multiplataforma (web, mobile, desktop e nuvem) utilizando tecnologias modernas. Duração: 3 anos (6 semestres).
+
+=== PRIMEIRO SEMESTRE ===
+
+IES011 - Engenharia de Software I
+Introdução aos processos de desenvolvimento de software. Aborda metodologias tradicionais como Cascata e Espiral, além de métodos Ágeis como Scrum e Kanban. Fundamentos de levantamento de requisitos, análise e documentação.
+
+ISW031 - Design Digital
+Princípios de design para interfaces digitais. Teoria das cores, tipografia, composição visual, grid systems. Ferramentas de design como Figma e Adobe XD. Fundamentos de experiência do usuário.
+
+ISO011 - Sistemas Operacionais e Redes de Computadores
+Fundamentos de sistemas operacionais (processos, threads, memória, sistemas de arquivos). Conceitos de redes de computadores, protocolos TCP/IP, modelo OSI, arquitetura cliente-servidor.
+
+IAL010 - Algoritmos e Lógica de Programação
+Introdução à lógica de programação. Estruturas de controle (if, else, switch, loops). Vetores e matrizes. Funções e procedimentos. Algoritmos fundamentais de busca e ordenação.
+
+ISW028 - Desenvolvimento Web I
+Fundamentos de desenvolvimento web. HTML5 semântico, CSS3 (Flexbox, Grid), JavaScript básico. Responsividade e mobile-first. Acessibilidade web (WCAG). Introdução ao DOM.
+
+IBD014 - Modelagem de Banco de Dados
+Modelagem conceitual com Modelo Entidade-Relacionamento (MER). Diagrama ER. Modelagem lógica e normalização (1FN, 2FN, 3FN, BCNF). Transformação de MER para modelo relacional.
+
+=== SEGUNDO SEMESTRE ===
+
+IES012 - Engenharia de Software II
+Padrões de projeto (Design Patterns) do GoF: Criacionais, Estruturais e Comportamentais. Arquitetura de software (MVC, MVP, MVVM). Princípios SOLID. Boas práticas de codificação e refatoração.
+
+IED005 - Estrutura de Dados
+Estruturas lineares (listas, pilhas, filas). Árvores (binária, AVL, B-tree). Grafos e algoritmos de busca (DFS, BFS). Algoritmos de ordenação avançados (Merge Sort, Quick Sort, Heap Sort). Análise de complexidade (Big O).
+
+IBD015 - Banco de Dados - Relacional
+SQL avançado: DDL, DML, DCL, TCL. Consultas complexas com JOINs, subqueries, views. Índices e otimização de consultas. Triggers, stored procedures e functions. Transações e ACID.
+
+MAT019 - Matemática para Computação
+Matemática discreta aplicada à computação. Lógica proposicional e de predicados. Teoria dos conjuntos. Relações e funções. Grafos e árvores. Combinatória e contagem.
+
+ILP036 - Técnicas de Programação I
+Programação Orientada a Objetos (POO) com Java ou C#. Classes, objetos, encapsulamento. Herança e polimorfismo. Interfaces e classes abstratas. Tratamento de exceções. Coleções e generics.
+
+ISW029 - Desenvolvimento Web II
+JavaScript avançado: ES6+, async/await, Promises. Frameworks front-end modernos (React, Vue ou Angular). Gerenciamento de estado. Consumo de APIs REST. SPA (Single Page Applications).
+
+=== TERCEIRO SEMESTRE ===
+
+ILP037 - Técnicas de Programação II
+Padrões avançados de POO. Princípios SOLID aplicados. Clean Code e boas práticas. Design Patterns avançados. Injeção de dependência. Programação funcional em linguagens orientadas a objetos.
+
+AGO021 - Gestão Ágil de Projetos de Software
+Metodologias ágeis: Scrum (sprints, dailies, retrospectivas), Kanban, Lean Software Development, Extreme Programming (XP). User Stories e estimativas. Product Backlog. Ferramentas de gestão ágil (Jira, Trello).
+
+IHC004 - Interação Humano Computador
+Princípios de usabilidade e acessibilidade. Heurísticas de Nielsen. Design centrado no usuário. Personas e cenários de uso. Prototipação (wireframes, mockups). Testes de usabilidade.
+
+IBD016 - Banco de Dados - Não Relacional
+Bancos de dados NoSQL. Tipos: documento (MongoDB), chave-valor (Redis), coluna (Cassandra), grafo (Neo4j). CAP theorem. Modelagem para NoSQL. Casos de uso e quando usar cada tipo.
+
+MAG004 - Álgebra Linear
+Vetores e operações vetoriais. Matrizes e determinantes. Sistemas lineares. Transformações lineares. Autovalores e autovetores. Aplicações em computação gráfica e machine learning.
+
+ING085 - Inglês I
+Inglês técnico para TI. Leitura e compreensão de documentação técnica. Vocabulário de programação e tecnologia. Redação de e-mails profissionais.
+
+ISW030 - Desenvolvimento Web III
+Desenvolvimento backend com Node.js ou Python. Criação de APIs RESTful. Autenticação e autorização (JWT, OAuth). Middlewares. Integração com bancos de dados. Deploy e hospedagem.
+
+=== QUARTO SEMESTRE ===
+
+IHC005 - Experiência do Usuário (UX)
+UX Research: entrevistas, questionários, testes de usabilidade. Arquitetura da informação. Card sorting. Prototipação de alta fidelidade. Design thinking. Métricas de UX.
+
+ISW032 - Integração e Entrega Contínua
+CI/CD (Continuous Integration/Continuous Deployment). Jenkins, GitHub Actions, GitLab CI. Docker e containerização. Kubernetes básico. DevOps practices. Automação de testes e deploy.
+
+ISW033 - Laboratório de Desenvolvimento Web
+Projeto integrador web full-stack. Desenvolvimento de aplicação completa do planejamento ao deploy. Trabalho em equipe usando metodologias ágeis. Versionamento com Git.
+
+MET004 - Estatística Aplicada
+Estatística descritiva: média, mediana, desvio padrão. Probabilidade e distribuições. Amostragem. Testes de hipótese. Correlação e regressão. Análise exploratória de dados.
+
+ILP038 - Programação para Dispositivos Móveis I
+Desenvolvimento mobile nativo (Android com Kotlin ou iOS com Swift) ou cross-platform (React Native, Flutter). Componentes de UI. Navegação entre telas. Armazenamento local. Consumo de APIs.
+
+ING086 - Inglês II
+Inglês técnico intermediário. Apresentações técnicas. Participação em reuniões. Escrita de documentação técnica. Vocabulário avançado de TI.
+
+IAL011 - Internet das Coisas e Aplicações
+Fundamentos de IoT. Arquitetura IoT. Microcontroladores (Arduino, ESP32, Raspberry Pi). Sensores e atuadores. Protocolos de comunicação (MQTT, CoAP). Integração com cloud.
+
+=== QUINTO SEMESTRE ===
+
+ING087 - Inglês III
+Inglês técnico avançado. Leitura de artigos científicos. Redação técnica avançada. Comunicação intercultural em ambientes de TI.
+
+ISW036 - Laboratório de Desenvolvimento para Dispositivos Móveis
+Projeto mobile completo. Integração com backend. Publicação em lojas (Google Play, App Store). Otimização de performance. Testes automatizados mobile.
+
+ILP039 - Programação para Dispositivos Móveis II
+Arquitetura mobile avançada: Clean Architecture, MVVM, MVI. Gerenciamento de estado. Testes unitários e de integração. Performance e otimização. Padrões de design mobile.
+
+ISG022 - Segurança no Desenvolvimento de Aplicações
+OWASP Top 10. Segurança de aplicações web. Criptografia (simétrica, assimétrica). Hashing e salting. SQL Injection, XSS, CSRF. Autenticação e autorização seguras. HTTPS e certificados.
+
+ISW034 - Computação em Nuvem I
+Fundamentos de cloud computing. Modelos de serviço (IaaS, PaaS, SaaS). Principais provedores (AWS, Azure, GCP). Serviços básicos: compute, storage, databases. Escalabilidade e alta disponibilidade.
+
+MAQ024 - Aprendizagem de Máquina
+Introdução ao Machine Learning. Regressão linear e logística. Árvores de decisão. KNN e SVM. Clustering (K-means). Validação cruzada. Bibliotecas: scikit-learn, pandas, numpy.
+
+=== SEXTO SEMESTRE ===
+
+ISW035 - Computação em Nuvem II
+Arquitetura cloud avançada. Microserviços. Containers e orquestração (Docker, Kubernetes). Serverless computing. Message queues e event-driven architecture. Monitoring e logging.
+
+ISW037 - Processamento de Linguagem Natural
+NLP (Natural Language Processing). Tokenização, stemming, lemmatização. TF-IDF e embeddings. Modelos de linguagem. Transformers (BERT, GPT). Análise de sentimentos. Chatbots e RAG.
+
+ISW039 - Mineração de Dados
+Data mining e knowledge discovery. Pré-processamento de dados. Clustering avançado. Regras de associação (Apriori). Classificação e predição. Visualização de dados.
+
+ISW038 - Laboratório de Desenvolvimento Multiplataforma
+Projeto integrador final multiplataforma. Desenvolvimento de aplicação completa web + mobile + cloud. Aplicação de todos os conhecimentos do curso. Trabalho em equipe e apresentação.
+
+ESM100 - Estágio Supervisionado em Desenvolvimento de Software Multiplataforma
+Estágio obrigatório de 240 horas em empresas da área de TI. Aplicação prática dos conhecimentos. Acompanhamento e relatórios. Desenvolvimento profissional.
+
+DDI009 - Ética Profissional e Patente
+Ética em TI e responsabilidade profissional. Propriedade intelectual: patentes, direitos autorais, licenças de software. Legislação brasileira de TI (LGPD, Marco Civil da Internet).
+
+IQS004 - Qualidade e Testes de Software
+Testes de software: unitários, integração, sistema, aceitação. TDD (Test Driven Development) e BDD (Behavior Driven Development). Frameworks de teste (JUnit, Jest, Pytest). Cobertura de código. Qualidade de software e métricas.
+
+ING088 - Inglês IV
+Inglês técnico profissional. Fluência em comunicação técnica. Redação de artigos e papers. Networking internacional. Preparação para certificações internacionais.
+
+=== ÁREAS DE CONHECIMENTO DO CURSO ===
+
+O curso abrange as seguintes áreas:
+- Engenharia de Software e Metodologias Ágeis
+- Desenvolvimento Web Full-Stack (Front-end e Back-end)
+- Desenvolvimento Mobile (Android/iOS/Cross-platform)
+- Banco de Dados (Relacional e NoSQL)
+- Computação em Nuvem e DevOps
+- Inteligência Artificial e Machine Learning
+- Processamento de Linguagem Natural
+- Segurança da Informação
+- Internet das Coisas (IoT)
+- Estrutura de Dados e Algoritmos
+- Design e Experiência do Usuário (UX/UI)
+- Qualidade e Testes de Software
+
+=== COMPETÊNCIAS DESENVOLVIDAS ===
+
+O egresso do curso estará apto a:
+- Desenvolver aplicações web responsivas e acessíveis
+- Criar aplicativos mobile nativos e multiplataforma
+- Projetar e implementar APIs RESTful
+- Modelar e gerenciar bancos de dados relacionais e NoSQL
+- Implementar soluções em nuvem escaláveis
+- Aplicar metodologias ágeis em projetos de software
+- Garantir segurança em aplicações
+- Realizar testes automatizados e garantir qualidade
+- Trabalhar com IA e Machine Learning
+- Desenvolver soluções IoT

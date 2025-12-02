@@ -1,0 +1,129 @@
+=================================================================
+   CHATBOT RAG - GRADE CURRICULAR DSM
+   Como Usar e Entregar o Projeto
+=================================================================
+
+📁 ESTRUTURA DE ARQUIVOS PARA ENTREGA:
+--------------------------------------
+P3/
+├── rag_chatbot.py          ← Script principal do chatbot
+├── requirements.txt        ← Dependências Python
+├── README.md              ← Documentação completa
+├── COMO_USAR.txt          ← Este arquivo
+├── data/
+│   └── grade_curricular_dsm.txt  ← Base de conhecimento
+├── faiss_index.bin        ← Índice FAISS (gerado automaticamente)
+├── chunks_meta.csv        ← Metadados dos chunks (gerado automaticamente)
+└── venv/                  ← Ambiente virtual (NÃO ENVIAR)
+
+⚠️ IMPORTANTE: NÃO ENVIE A PASTA "venv" PELO TEAMS!
+   Ela é muito grande e desnecessária para entrega.
+
+=================================================================
+🚀 COMO EXECUTAR O PROJETO:
+=================================================================
+
+1. INSTALAÇÃO (primeira vez):
+   
+   a) Crie o ambiente virtual:
+      python -m venv venv
+   
+   b) Ative o ambiente virtual:
+      .\venv\Scripts\Activate.ps1
+   
+   c) Instale as dependências:
+      pip install -r requirements.txt
+
+2. EXECUÇÃO:
+   
+   a) Ative o ambiente virtual:
+      .\venv\Scripts\Activate.ps1
+   
+   b) Execute o chatbot:
+      python rag_chatbot.py
+   
+   c) Digite suas perguntas e pressione Enter
+   
+   d) Digite "sair" para encerrar
+
+=================================================================
+💬 EXEMPLOS DE PERGUNTAS:
+=================================================================
+
+✅ LISTAR DISCIPLINAS POR SEMESTRE:
+   - "quais materias vou ter no primeiro semestre?"
+   - "liste as disciplinas do terceiro semestre"
+   - "materias do quinto semestre"
+
+✅ DETALHES DE UMA DISCIPLINA:
+   - "o que vou aprender em Design Digital?"
+   - "sobre Banco de Dados Relacional"
+   - "o que é ensinado em Engenharia de Software I?"
+
+✅ CONTEÚDO DE UM SEMESTRE:
+   - "o que vou aprender no segundo semestre?"
+   - "conteúdo do quarto semestre"
+
+✅ IDENTIFICAR SEMESTRE DE UMA DISCIPLINA:
+   - "em qual semestre vou aprender Computação em Nuvem?"
+   - "quando vou ter Estrutura de Dados?"
+   - "que semestre tem Machine Learning?"
+
+✅ INFORMAÇÕES GERAIS DO CURSO:
+   - "quais são as áreas do curso?"
+   - "quais competências o curso desenvolve?"
+   - "qual a duração do curso?"
+
+=================================================================
+📦 ARQUIVOS GERADOS AUTOMATICAMENTE:
+=================================================================
+
+- faiss_index.bin: Índice vetorial FAISS (criado na primeira execução)
+- chunks_meta.csv: Metadados dos chunks de texto
+- dialogo.jsonl: Log das interações (opcional)
+
+Estes arquivos são recriados automaticamente se deletados.
+
+=================================================================
+🔧 PROBLEMAS COMUNS:
+=================================================================
+
+❌ Erro "No module named 'pandas'":
+   → Solução: Ative o venv e instale dependências
+   .\venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+
+❌ Erro ao carregar modelo:
+   → Solução: Aguarde o download automático dos modelos
+   (distilgpt2 e sentence-transformers/all-MiniLM-L6-v2)
+
+❌ Respostas incoerentes:
+   → Solução: Delete faiss_index.bin e chunks_meta.csv
+   Remove-Item faiss_index.bin, chunks_meta.csv
+   python rag_chatbot.py
+
+=================================================================
+📧 ENTREGA PELO TEAMS:
+=================================================================
+
+OPÇÃO 1 - Enviar pasta sem venv:
+   1. Copie a pasta P3 para outro local
+   2. DELETE a subpasta "venv" da cópia
+   3. Envie a pasta pelo Teams
+
+OPÇÃO 2 - Enviar apenas arquivos essenciais:
+   Envie individualmente:
+   ✅ rag_chatbot.py
+   ✅ requirements.txt
+   ✅ README.md
+   ✅ data/grade_curricular_dsm.txt
+   ✅ faiss_index.bin (opcional)
+   ✅ chunks_meta.csv (opcional)
+
+O professor poderá recriar o ambiente com:
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   python rag_chatbot.py
+
+=================================================================

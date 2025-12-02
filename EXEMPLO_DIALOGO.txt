@@ -1,0 +1,110 @@
+﻿=================================================================
+   EXEMPLO DE DIÁLOGO - 5 INTERAÇÕES
+   Chatbot RAG - Grade Curricular DSM
+=================================================================
+
+Interação 1: Lista de disciplinas do primeiro semestre
+-------------------------------------------------------
+Você: quais materias vou ter no primeiro semestre?
+
+Chatbot: 
+• IES011 - Engenharia de Software I
+• ISW031 - Design Digital
+• ISO011 - Sistemas Operacionais e Redes de Computadores
+• IAL010 - Algoritmos e Lógica de Programação
+• ISW028 - Desenvolvimento Web I
+• IBD014 - Modelagem de Banco de Dados
+
+=================================================================
+
+Interação 2: Detalhes de uma disciplina específica
+---------------------------------------------------
+Você: o que vou aprender em Design Digital?
+
+Chatbot:
+ISW031 - Design Digital
+
+Princípios de design para interfaces digitais. Teoria das cores, tipografia, composição visual, grid systems. Ferramentas de design como Figma e Adobe XD. Fundamentos de experiência do usuário.
+
+=================================================================
+
+Interação 3: Lista de disciplinas de outro semestre
+----------------------------------------------------
+Você: quais disciplinas do terceiro semestre?
+
+Chatbot:
+• ILP037 - Técnicas de Programação II
+• AGO021 - Gestão Ágil de Projetos de Software
+• IHC004 - Interação Humano Computador
+• IBD016 - Banco de Dados - Não Relacional
+• MAG004 - Álgebra Linear
+• ING085 - Inglês I
+• ISW030 - Desenvolvimento Web III
+
+=================================================================
+
+Interação 4: Informações sobre disciplina técnica
+--------------------------------------------------
+Você: o que vou aprender em Banco de Dados Relacional?
+
+Chatbot:
+IBD015 - Banco de Dados - Relacional
+
+SQL avançado: DDL, DML, DCL, TCL. Consultas complexas com JOINs, subqueries, views. Índices e otimização de consultas. Triggers, stored procedures e functions. Transações e ACID.
+
+=================================================================
+
+Interação 5: Identificar semestre de uma disciplina
+----------------------------------------------------
+Você: em qual semestre vou aprender Banco de Dados Relacional?
+
+Chatbot:
+IBD015 - Banco de Dados - Relacional
+
+Esta disciplina é oferecida no segundo semestre do curso.
+
+=================================================================
+
+EXEMPLOS ADICIONAIS:
+
+Interação Extra 1: Competências do curso
+-----------------------------------------
+Você: quais competências o curso desenvolve?
+
+Chatbot:
+O egresso do curso DSM estará apto a:
+
+  - Desenvolver aplicações web responsivas e acessíveis
+  - Criar aplicativos mobile nativos e multiplataforma
+  - Projetar e implementar APIs RESTful
+  - Modelar e gerenciar bancos de dados relacionais e NoSQL
+  - Implementar soluções em nuvem escaláveis
+  - Aplicar metodologias ágeis em projetos de software
+  - Garantir segurança em aplicações
+  - Realizar testes automatizados e garantir qualidade
+  - Trabalhar com IA e Machine Learning
+  - Desenvolver soluções IoT
+
+=================================================================
+
+Interação Extra 2: Áreas do curso
+----------------------------------
+Você: quais áreas o curso abrange?
+
+Chatbot:
+O curso abrange as seguintes áreas:
+
+  - Engenharia de Software e Metodologias Ágeis
+  - Desenvolvimento Web Full-Stack (Front-end e Back-end)
+  - Desenvolvimento Mobile (Android/iOS/Cross-platform)
+  - Banco de Dados (Relacional e NoSQL)
+  - Computação em Nuvem e DevOps
+  - Inteligência Artificial e Machine Learning
+  - Processamento de Linguagem Natural
+  - Segurança da Informação
+  - Internet das Coisas (IoT)
+  - Estrutura de Dados e Algoritmos
+  - Design e Experiência do Usuário (UX/UI)
+  - Qualidade e Testes de Software
+
+=================================================================
